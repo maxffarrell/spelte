@@ -183,7 +183,7 @@ importers:
         version: 0.1.13(svelte@5.57.2(@typescript-eslint/types@8.71.1))
       opentype.js:
         specifier: ^2.0.0
-        version: 2.0.0
+        version: 2.0.2
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -2139,8 +2139,8 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
-  opentype.js@2.0.0:
-    resolution: {integrity: sha512-kCyjv6xdDY1W/jLWZ/L3QhhTlKUqDZMQ5+Jdlw12b3dXkKNpYBqqlMMj0YDQPShWFTMwgZI1hG14kN3XUDSg/A==}
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==}
     hasBin: true
 
   optionator@0.9.4:
@@ -4544,7 +4544,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  opentype.js@2.0.0: {}
+  opentype.js@2.0.2: {}
 
   optionator@0.9.4:
     dependencies:
