@@ -12,6 +12,7 @@ minimumReleaseAgeExclude:
 
 # Patch the selector parser used by Tailwind typography (GHSA-rj75-hqrm-r3gf).
 overrides:
+  minimatch@^10: 11.0.10
   "@tailwindcss/typography>postcss-selector-parser": ^7.1.6
 
 # CVE-2026-111497: require patched Node runtimes.
